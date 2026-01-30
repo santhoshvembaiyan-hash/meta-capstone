@@ -1,0 +1,51 @@
+.dish-card {
+    background-color: #edefee;
+    border-radius: 16px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .dish-image {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+  }
+  
+  .dish-content {
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+  }
+  
+  .dish-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  .dish-price {
+    color: #ee9972;
+    font-weight: bold;
+  }
+  
+  .dish-description {
+    margin: 1rem 0;
+    flex-grow: 1;
+    color: #495e57;
+  }
+  
+  .dish-order {
+    background: none;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+    text-align: left;
+    padding: 0;
+  }
+  
+  .dish-order:hover {
+    text-decoration: underline;
+  }
+  

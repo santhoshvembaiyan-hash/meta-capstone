@@ -1,0 +1,27 @@
+.specials {
+    padding: 4rem 0;
+  }
+  
+  .specials-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 10%;
+  }
+  
+  .specials-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2rem;
+  }
+  
+  .specials-header h2 {
+    font-size: 2rem;
+  }
+  
+  .specials-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+  }
+  
